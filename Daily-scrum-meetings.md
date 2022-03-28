@@ -12,6 +12,7 @@ The team : Helped each other further divide the user stories to different tasks.
 
 Present: Everyone
 Where : Whatsapp call
-Hope : Reacreated the board Audry did , because she could not access it
-The team chose Tasks:
-Audry :  
+Hope : Re-created the board Audry did , because she could not access it
+The team chose Tasks: Task selection available on softwaredesign22.atlassian.net
+The team : spoke about finding a suitable technology for storing database
+ 
