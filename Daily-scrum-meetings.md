@@ -49,14 +49,28 @@ Gudani:
 1 April
 Present : 
 Where :whatsapp chat 
-Audry :
+Audry:Checked on linking backend to front end
 Hope:
 Khano:
 Thibello:
 Tshivulufu:
 Vhuhulu
 Sean:
-Gudani:
+Gudani: Finished the create new log Widgets
+
+
+4 April
+Present : 
+Where : 
+Audry:
+Hope:
+Khano:
+Thibello:
+Tshivulufu:
+Vhuhulu
+Sean:
+Gudani: 
+
 
 5 April
 Present : 
@@ -70,18 +84,30 @@ Vhuhulu
 Sean:
 Gudani:
 
+4 April
+Present : 
+Where :whatsapp chat 
+Audry :Started drop down
+Hope: PC set up
+Khano: Looking at backend stuff
+Thibello:
+Tshivulufu: Looking at backend stuff
+Vhuhulu:Looking at backend stuff
+Sean:
+Gudani:
+
 
 6 April
 Present : 
 Where :whatsapp chat 
-Audry :
-Hope:
-Khano:
-Thibello:
-Tshivulufu:
-Vhuhulu
+Audry : Finished type and subtype dropdown
+Hope: Code the add to log design
+Khano:Looking at backend stuff
+Thibello: 
+Tshivulufu: Looking at backend stuff
+Vhuhulu:Looking at backend stuff
 Sean:
-Gudani:
+Gudani:Sorted the join log widget.
 
 
 7 April
