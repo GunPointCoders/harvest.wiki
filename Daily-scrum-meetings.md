@@ -37,58 +37,58 @@ Everyone : Still completing what they were doing on the previous day.
 Present : Everyone 
 Where :whatsapp chat 
 Audry : Done with sign in , sign up php , connect php
-Hope:
-Khano:
-Thibello:
-Tshivulufu:
-Vhuhulu
-Sean:
-Gudani:
+Hope: Coding widgets
+Khano: figuring out back end
+Thibello: researching on database
+Tshivulufu: figuring out backend
+Vhuhulu:trying to connect databaseand php
+Sean:figuring out how the validate works
+Gudani:Continuing with the widgets
 
 
 1 April
 Present : 
 Where :whatsapp chat 
 Audry:Checked on linking backend to front end
-Hope:
-Khano:
-Thibello:
-Tshivulufu:
-Vhuhulu
-Sean:
+Hope: Checked what documentation will be needed for sprint 1 
+Khano: Stuck on the linking front end and backend issue
+Thibello: Trying to figure out some validations
+Tshivulufu: Stuck on the linking front end and backend issue
+Vhuhulu: Stuck on the linking front end and backend issue
+Sean: Trying to figure out some validations
 Gudani: Finished the create new log Widgets
 
 
 4 April
 Present : 
 Where : 
-Audry:
-Hope:
-Khano:
-Thibello:
-Tshivulufu:
-Vhuhulu
-Sean:
-Gudani: 
+Audry: Started some drop down menu
+Hope: Fixed Audry code for drop down menu
+Khano: Checked how firebase works
+Thibello: Checked how firebase works
+Tshivulufu: Checked how firebase works
+Vhuhulu: Checked how firebase works
+Sean: Email validation
+Gudani: started with the Widget that takes to create log,join existing log 
 
 
 5 April
 Present : 
 Where :whatsapp chat 
-Audry :
-Hope:
-Khano:
-Thibello:
-Tshivulufu:
-Vhuhulu
-Sean:
-Gudani:
+Audry : Stuck on getting nested drop down menus
+Hope: Created the view log
+Khano: Checking if we can use fire base
+Thibello: Drew the high level architecture diagrams
+Tshivulufu: worked with khano
+Vhuhulu: worked with khano
+Sean: dealing with the password obscure issue
+Gudani:  finished with the Widget that takes to create log,join existing log 
 
 4 April
 Present : 
 Where :whatsapp chat 
-Audry :Started drop down
-Hope: PC set up
+Audry :Started the scroll view
+Hope: Made sure all front end looks nice
 Khano: Looking at backend stuff
 Thibello:
 Tshivulufu: Looking at backend stuff
@@ -113,9 +113,9 @@ Gudani:Sorted the join log widget.
 7 April
 Present : 
 Where :whatsapp chat 
-Audry :
-Hope:
-Khano:
+Audry :Cancelled the type and subtype and made the option to be add log 
+Hope: Trying to figure out view log
+Khano: 
 Thibello:
 Tshivulufu:
 Vhuhulu
@@ -126,8 +126,8 @@ Gudani:
 8 April
 Present : 
 Where :whatsapp chat 
-Audry :
-Hope:
+Audry : Trying to figure out view log
+Hope: Trying to figure out view log
 Khano:
 Thibello:
 Tshivulufu:
@@ -137,16 +137,6 @@ Gudani:
 
 
 
-10 April
-Present : 
-Where :whatsapp chat 
-Audry :
-Hope:
-Khano:
-Thibello:
-Tshivulufu:
-Vhuhulu
-Sean:
-Gudani:
+
 
 
