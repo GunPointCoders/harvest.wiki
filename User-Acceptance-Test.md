@@ -1,3 +1,4 @@
+#Sprint 1
 ### User Story
 As a farmer I can create an account so I can access the app.
 ### Acceptance Test
@@ -27,3 +28,29 @@ Given I am a farmer, when authorized to join an existing log then I can view and
 As a farmer I can add into the log so I can keep track of what I harvested.
 ### Acceptance Test
 Given I am a farmer, when I add into a log then I should be able to track what I harvested.
+
+#Sprint 2
+### User Story
+As a farmer, I can select the type of product for which I want to view analytics.
+### Acceptance Test
+Given I am a farmer, when I select a type of product I should be able to vie that product's analytics
+
+### User Story
+As a farmer, I can filter a time period to observe how my harvest is progressing throughout that period.
+### Acceptance Test
+Given I am a farmer, when I filter a time period I should see the progress of my harvest throughout that period
+
+### User Story
+As a farmer, I can view the analytics of a specific category of my produce.
+### Acceptance Test
+Given I am a farmer, when I select a category I should see its analytics
+
+### User Story
+As a farmer, I can see the total weight in kilograms of any type of food I have harvested.
+### Acceptance Test
+Given I am a farmer, when I select the total I should see the total weight of the food I harvested
+
+### User Story
+As a farmer, I can select the sort of representation I want to utilize to display my data.
+### Acceptance Test
+Given I am a farmer, when I select a representation I should see it representing my data
