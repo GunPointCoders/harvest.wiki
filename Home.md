@@ -91,19 +91,20 @@ Use case diagrams describe the system’s architecture through use case.
 Logical View: Class Diagram
 
 From the logical view of the diagram, we get to understand the functionality provided to the farmer. It decomposes the system into key abstraction namely classes and objects. In this sprint we see that classes like farmer and representation work together because if the farmer chooses a representation, that class gets called.
-![classDiagram](https://user-images.githubusercontent.com/100839097/169797693-7afeeaae-54be-4047-afae-c9f4fe18a68e.png)
+![classDiagram](https://user-images.githubusercontent.com/100839097/169812959-0c20d107-e64f-4af2-ac95-6d2db325cb64.png)
 
 
 Development View: Component Diagram
 
 The development view is concerned with software administration from the point of view of the programmer. It focuses on the components, in this case that would be the app, database and server and how they connect to work together. When a farmer select a functionality, the app requests from the database using a server, it divides the functionality into components.
-![componentDiagram](https://user-images.githubusercontent.com/100839097/169797846-8bd0afd4-ee07-4644-b4b2-7e86be277fc7.png)
+![componentDiagram](https://user-images.githubusercontent.com/100839097/169812668-b5bbe814-71b1-4b12-8372-1107d65d5576.png)
 
 
 Physical View: Deployment Diagram
 
 Deployment diagram models the physical artifacts on nodes. It explains the physical view, like where the app can be run and that could be a smartphone android device or IOS. And that is what our app will support, it works for both android and flutter.
-![deploymentDiagram](https://user-images.githubusercontent.com/100839097/169797921-a302dfc0-08b5-4a5b-8ed0-399db3848e46.png)
+![deploymentDiagram](https://user-images.githubusercontent.com/100839097/169812586-f8160c79-ed55-4f6a-8279-091f97b98546.png)
+
 
 Process View: Sequence Diagram
 
@@ -113,7 +114,7 @@ The sequence diagram shows how components/objects in a system interact. It descr
 
 Scenario: Use case Diagram
 
-Use case diagrams decribe the system’s architecture through use case. In this sprint it shows us what the user is able to do and what the system is responsible for.
+Use case diagrams describe the system’s architecture through use case. In this sprint it shows us what the user is able to do and what the system is responsible for.
 ![useCaseDiagram drawio](https://user-images.githubusercontent.com/100839097/169798608-6addcd1f-cd75-48e9-a874-833b9eafba0d.png)
 
 
