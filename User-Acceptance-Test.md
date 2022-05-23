@@ -1,10 +1,10 @@
 ###Sprint 1
-## User Story
+# User Story
 As a farmer I can create an account so I can access the app.
 ## Acceptance Test
 Given I am a farmer and have input valid credentials, when I create an account then it should be created.
 
-## User Story
+# User Story
 As a farmer I can use my credentials to log into the app.
 ## Acceptance Test
 Given I am a farmer with an existing account, when I use my email and password then I should log in. 
