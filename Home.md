@@ -32,7 +32,7 @@ A user must be able to create an account then log in to create a log that they c
 2. Be able to filter a time period
 * Use a dropdown with different time periods
 
-3. Needs to be able to filter a specific ccategory
+3. Needs to be able to filter a specific category
 * Use a dropdown with different categories
 
 4. Be able to see total 
@@ -40,6 +40,56 @@ A user must be able to create an account then log in to create a log that they c
 
 5. Need to have options of types of presentation
 * Use either graph or pie chart
+
+Logical View: Class Diagram
+
+From the logical view of the diagram, we get to understand the functionality provided to the farmer. It decomposes the system into key abstraction namley classes and objects. And in this sprint we have the farmer class working with the other classes to achive this sprint’s goal. The farmer class is able to call the time period class, when a farmer selects it.
+![Class drawio](https://user-images.githubusercontent.com/100839097/169795713-bd4cf194-85e2-4cb1-9caa-e1cb480078a8.png)
+
+
+Development View: Component Diagram
+
+The development view is concerned with software administration from the point of view of the programmer. It focuses on the components, in this case that would be the app, database and server and how they connect to work together. When a farmer select a functionality, the app requests from the database using a server.
+![Component drawio](https://user-images.githubusercontent.com/100839097/169795766-15de1677-6574-49de-8130-ab95e8ca0f70.png)
+
+
+Physical View: Deployment Diagram
+
+Deployment diagram models the physical artifacts on nodes. It explains the physical view, like where the app can be run and that could be a smartphone adroid device or IOS.
+![Deployment  drawio(1)](https://user-images.githubusercontent.com/100839097/169795797-cd4bb3b4-61eb-4a2a-81ee-359cee4e5558.png)
+
+
+Process View: Sequence Diagram
+
+The sequence diagram shows how componets/objects in a system inteact. It describes the process in terms of functionality when in use. Like when a farmer wants to view analytics of produce, it will describe the process of getting to that.
+
+
+Scenarios: Use case Diagram
+![image0](https://user-images.githubusercontent.com/100839097/169795868-d05a51ef-94b9-4793-a463-7c2edd84928e.jpeg)
+![image0 (1)](https://user-images.githubusercontent.com/100839097/169795987-a0faad2b-5f9a-4b02-bf56-930ec620d5ca.jpeg)
+
+Scenario: Use case Diagram
+Use case diagrams decribes the system’s architecture through use case. 
+
+
+### Sprint 3
+1. Needs to be able to see daily harvest
+* Get product items from database
+* Display them on the page and group by day harvested
+
+2. Be able to see atlas page
+* Get data from the database
+* Display atlas information
+
+3. Navigate between atlas and graph
+* Have a button to go to atlas/graphs
+
+4. View items in ascending order
+* Arrange items based on the date.
+
+
+
+
 ## Note*
 
 * Please not that we used Jira to document our Scrum development.
