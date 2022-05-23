@@ -109,6 +109,7 @@ Deployment diagram models the physical artifacts on nodes. It explains the physi
 Process View: Sequence Diagram
 
 The sequence diagram shows how components/objects in a system interact. It describes the process in terms of functionality when in use. Like when a farmer clicks to view the daily harvest on the front end, the database on the back end gets the data and displays it for the user to see.
+
 ![sequenceDiagram drawio](https://user-images.githubusercontent.com/100839097/169798441-881da9ce-becf-4c35-8d7e-df0abec26d8a.png)
  
 
