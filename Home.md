@@ -61,15 +61,16 @@ Deployment diagram models the physical artifacts on nodes. It explains the physi
 
 Process View: Sequence Diagram
 
-The sequence diagram shows how componets/objects in a system inteact. It describes the process in terms of functionality when in use. Like when a farmer wants to view analytics of produce, it will describe the process of getting to that.
+The sequence diagram shows how componets/objects in a system inteact. It describes the process in terms of functionality when in use. Like when a farmer wants to view an
+![image0](https://user-images.githubusercontent.com/100839097/169798249-cbcce828-0790-4790-8e82-75d56587e814.jpeg)
+alytic
 
-
-Scenarios: Use case Diagram
-![image0](https://user-images.githubusercontent.com/100839097/169795868-d05a51ef-94b9-4793-a463-7c2edd84928e.jpeg)
-![image0 (1)](https://user-images.githubusercontent.com/100839097/169795987-a0faad2b-5f9a-4b02-bf56-930ec620d5ca.jpeg)
 
 Scenario: Use case Diagram
+
 Use case diagrams decribes the system’s architecture through use case. 
+![image0 (1)](https://user-images.githubusercontent.com/100839097/169795987-a0faad2b-5f9a-4b02-bf56-930ec620d5ca.jpeg)
+
 
 
 ### Sprint 3
@@ -87,7 +88,33 @@ Use case diagrams decribes the system’s architecture through use case.
 4. View items in ascending order
 * Arrange items based on the date.
 
+Logical View: Class Diagram
 
+From the logical view of the diagram, we get to understand the functionality provided to the farmer. It decomposes the system into key abstraction namley classes and objects.
+![classDiagram](https://user-images.githubusercontent.com/100839097/169797693-7afeeaae-54be-4047-afae-c9f4fe18a68e.png)
+
+
+Development View: Component Diagram
+
+The development view is concerned with software administration from the point of view of the programmer. It focuses on the components, in this case that would be the app, database and server and how they connect to work together. When a farmer select a functionality, the app requests from the database using a ser
+![componentDiagram](https://user-images.githubusercontent.com/100839097/169797846-8bd0afd4-ee07-4644-b4b2-7e86be277fc7.png)
+ver.
+
+Physical View: Deployment Diagram
+
+Deployment diagram models the physical artifacts on nodes. It explains the physical view, like where the app can be run and that could be a smartphone adroid device or IOS.
+![deploymentDiagram](https://user-images.githubusercontent.com/100839097/169797921-a302dfc0-08b5-4a5b-8ed0-399db3848e46.png)
+
+Process View: Sequence Diagram
+
+The sequence diagram shows how componets/objects in a system inteact. It describes the process in terms of functionality when in use. Like when a farmer wants to view and in this case
+![sequenceDiagram drawio](https://user-images.githubusercontent.com/100839097/169798441-881da9ce-becf-4c35-8d7e-df0abec26d8a.png)
+ 
+
+Scenario: Use case Diagram
+
+Use case diagrams decribes the system’s architecture through use case. 
+![useCaseDiagram drawio](https://user-images.githubusercontent.com/100839097/169798608-6addcd1f-cd75-48e9-a874-833b9eafba0d.png)
 
 
 ## Note*
