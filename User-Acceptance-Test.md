@@ -82,3 +82,32 @@ Given I am a farmer, when I click atlas/back buttons I should be able to go back
 As a farmer, I can view my harvested items in an order of "newly added" first
 ### Acceptance Test
 Given I am a farmer, when I add to the log I should see last added items first.
+
+
+# Sprint 4
+
+### User Story
+* As a farmer, I can see a graph that displays nothing if products were not harvested in that month.
+### Acceptance Test
+* Given I am a farmer, when I view harvested items I should see all the months appear of the selected time period.
+
+### User Story
+* As a farmer, I can share a log with other users so they can add to it.
+### Acceptance Test
+* Given I am a farmer, when I press the share button I should be able to see users I shared my log with access the log.
+
+### User Story
+* As a farmer, I can have a level filter that will have categories as options.
+### Acceptance Test
+* Given I am a farmer, when I click the level dropdown it should display categories I can choose from to view harvested analytics based on.
+
+### User Story
+* As a farmer, I can select a category on the level filter and it should show graph based on that category.
+### Acceptance Test
+* Given I am a farmer, when I select the category on the level filter it should display my analytics.
+
+### User Story
+* As a farmer, should have options from the category I selected to view my harvested product based on.
+### Acceptance Test
+* Given I am a farmer, when I choose a category I should be able to view analytics based on the options that are in that category (e.g "Vegetables" for the category "Supertype")
+
