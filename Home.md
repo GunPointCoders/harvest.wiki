@@ -6,7 +6,9 @@
 
 The movement towards sustainability and food sovereignty has gained momentum in recent years. Numerous people have started producing food in their backyards and public spaces as a result of this movement. The harvest app is a mobile application designed to make the process of growing and harvesting food more efficient.
 
-A user must be able to create an account then log in to create a log that they can add items they have in their garden to it. Adding to that, a user must be able to view analytics of the harvested items, that includes being able to view the last week progress, 6 months or even a year. And they should be able to view that based on the type of food, supertype, subtype or total.
+A user must be able to create an account then log in to create a log that they can add items they have in their garden to it. Adding to that, a user must be able to view analytics of the harvested items, that includes being able to view the last week progress, 6 months or even a year. And they should be able to view that based on the type of food, supertype, subtype or total. 
+
+A user must have be able to view an atlas page that has information on when to plant/harvest items. They must also be able to share their log with other users so they can add to it. They must also be able to view a pie chart that shows total of each category to see how much they harvested.
 
 ## High-level Outline
 ### Sprint 1
@@ -118,6 +120,24 @@ Scenario: Use case Diagram
 Use case diagrams describe the system’s architecture through use case. In this sprint it shows us what the user is able to do and what the system is responsible for.
 ![useCaseDiagram drawio](https://user-images.githubusercontent.com/100839097/169798608-6addcd1f-cd75-48e9-a874-833b9eafba0d.png)
 
+
+### Sprint 4
+1. Needs to be able to share log with other users
+* Generate a unique code for each log and share with other users.
+
+2. Needs to be able to filter a level
+* Use a dropdown with different categories as options
+
+3. Needs to be able to filter a specific choosen category
+* Use a dropdown with different items of that category.
+
+4. Needs to be able to see total of all categories
+* Get total item in kg of all categories
+* Display them using a pie chart
+
+5. Needs to show all months even empty ones
+* Get data for specific time period on the database
+* Display a bar-graph based on selected data with no bars in empty months
 
 ## Note*
 
