@@ -139,6 +139,44 @@ Use case diagrams describe the system’s architecture through use case. In this
 * Get data for specific time period on the database
 * Display a bar-graph based on selected data with no bars in empty months
 
+Logical View: Class Diagram
+
+From the logical view of the diagram, we get to understand the functionality provided to the farmer. It decomposes the system into key
+abstractions namely classes and objects. In this sprint we see that classes like farmer and representation work together because if the farmer chooses a representation for category, that class gets called and displays a pie chart.
+
+![classDiagram](https://user-images.githubusercontent.com/100839097/172167791-bc12c042-2e6d-4d16-9e7e-001eaf973989.png)
+
+
+Development View: Component Diagram
+
+The development view is concerned with software administration from the point of view of the programmer. It focuses on the components, in this case that would be the app, database and server and how they connect to work together. When a farmer select a functionality, the app requests from the database using a server, it divides the functionality into components.
+
+![componentDiagram](https://user-images.githubusercontent.com/100839097/172167890-8c06d79e-4ec9-4915-8690-fa45b65af61f.png)
+
+
+
+Physical View: Deployment Diagram
+
+Deployment diagram models the physical artifacts on nodes. It explains the physical view, like where the app can be run and that could be a smartphone android device or IOS. And that is what our app will support, it works for both android and flutter.
+
+
+![deploymentDiagram](https://user-images.githubusercontent.com/100839097/172167975-20c81ea2-df3c-47ea-90cc-26b637cf8760.png)
+
+
+Process View: Sequence Diagram
+
+The sequence diagram shows how components/objects in a system interact. It describes the process in terms of functionality when in use. Like when a farmer clicks to view the monthly harvest on the front end, the database on the back end gets the data and displays it for the user to see including the months that have nothing on them if they're part of the selected period.
+![sequenceDiagram drawio](https://user-images.githubusercontent.com/100839097/172168040-7e6708c3-dcf2-4d9e-9f9d-2b792b2162c7.png)
+
+
+
+Scenario: Use case Diagram
+
+Use case diagrams describe the system’s architecture through use case. In this sprint it shows us what the user is able to do and what the system is responsible for.
+![useCaseDiagram drawio](https://user-images.githubusercontent.com/100839097/172168083-b99c6c9d-22b9-420d-b4b6-add0dfd3af05.png)
+
+
+
 ## Note*
 
 * Please not that we used Jira to document our Scrum development.
